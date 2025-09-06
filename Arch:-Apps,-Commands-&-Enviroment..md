@@ -12,6 +12,7 @@ Environment:
 Maybe try **BSPWM**+**fish**/**zsh**
 
 Progs:
+***
 kitty - //Terminal 
 
 alacritty - //Teminal (maybe 2-th way)
