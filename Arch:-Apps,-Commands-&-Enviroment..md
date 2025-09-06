@@ -6,13 +6,13 @@ After install system:
 //`-y` _refreshes your local package database_
 
 //`-u` _upgrade all installed packages that have newer versions available in the refreshed package database._
-
+***
 Environment:
 
 Maybe try **BSPWM**+**fish**/**zsh**
-
-Progs:
 ***
+Progs:
+
 kitty - //Terminal 
 
 alacritty - //Teminal (maybe 2-th way)
